@@ -1,0 +1,16 @@
+{
+  "name": "onnidesign",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OnniDesign — Desktop UI Design & UML studio with embedded commercial AI agents via MCP",
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "pnpm --filter @onnidesign/desktop dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "tauri:dev": "pnpm --filter @onnidesign/desktop tauri dev",
+    "tauri:build": "pnpm --filter @onnidesign/desktop tauri build",
+    "mcp:dev": "pnpm --filter @onnidesign/mcp-server dev",
+    "mcp:build": "pnpm --filter @onnidesign/mcp-server build"
+  }
+}
